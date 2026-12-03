@@ -382,11 +382,9 @@ dialog::backdrop { background: rgb(10 12 10 / .55); backdrop-filter: blur(3px); 
       sorted = shown.slice().sort((a, b) => keyOf(a).localeCompare(keyOf(b)) || (a.year || 0) - (b.year || 0));
       sorted.forEach(b => { let k = norm(keyOf(b)).charAt(0).toUpperCase(); if (!/[A-Z]/.test(k)) k = "#"; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(b); });
     }
-    const thisYear = new Date().getFullYear();
     let html = "";
     for (const [k, list] of groups) {
-      const note = state.group === "year" && k === thisYear ? " · in progress" : "";
-      html += `<section class="case"><div class="plaque"><h2>${esc(k)}</h2><small>${list.length} ${list.length === 1 ? "book" : "books"}${note}</small><i class="bar"></i></div><div class="shelf${state.mode === "covers" ? " covers" : ""}">${shelfHTML(list)}</div></section>`;
+      html += `<section class="case"><div class="plaque"><h2>${esc(k)}</h2><small>${list.length} ${list.length === 1 ? "book" : "books"}</small><i class="bar"></i></div><div class="shelf${state.mode === "covers" ? " covers" : ""}">${shelfHTML(list)}</div></section>`;
     }
     $("#library").innerHTML = html || `<div class="empty">No books on the shelf match that.<br><button class="chip" type="button" id="reset">Clear search and filters</button></div>`;
     $("#count").textContent = shown.length === books.length ? `${books.length} books` : `${shown.length} of ${books.length} books`;
