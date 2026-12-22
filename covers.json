@@ -1842,7 +1842,9 @@
 "src": "https://covers.openlibrary.org/b/id/8780392-M.jpg"
 },
 "the effective executive the definitive guide to getting the right things done|peter drucker": {
-"none": 1795279618793
+"color": "#35686a",
+"ink": "#f6efe2",
+"src": "https://covers.openlibrary.org/b/id/15616497-M.jpg"
 },
 "the emperor of all maladies a biography of cancer|siddhartha mukherjee": {
 "color": "#74705b",
@@ -1978,6 +1980,11 @@
 },
 "the house of gucci a true story of murder madness glamour and greed|sarah gay forden": {
 "none": 1797879378653
+},
+"the house of mouse bob iger and the war of succession at disney|robbie whelan": {
+"color": "#3465a3",
+"ink": "#f6efe2",
+"src": "https://covers.openlibrary.org/b/id/15285696-M.jpg"
 },
 "the hundred year marathon china s secret strategy to replace america as the global superpower|michael pillsbury": {
 "color": "#ffffff",
@@ -2239,7 +2246,7 @@
 "src": "https://covers.openlibrary.org/b/id/6783126-M.jpg"
 },
 "the revenue operations manual how to build a high growth predictable and scalable business|sean lane": {
-"none": 1795279618793
+"none": 1797957884885
 },
 "the revolution was televised the cops crooks slingers and slayers who changed tv forever|alan sepinwall": {
 "color": "#353a3c",
@@ -2272,7 +2279,7 @@
 "src": "https://covers.openlibrary.org/b/id/115219-M.jpg"
 },
 "the road to camelot inside jfk s five year campaign|thomas oliphant": {
-"none": 1795279618793
+"none": 1797957884885
 },
 "the road to character|david brooks": {
 "color": "#ce4e33",
@@ -2285,7 +2292,9 @@
 "src": "https://covers.openlibrary.org/b/id/198120-M.jpg"
 },
 "the running ground a father a son and the simplest of sports|nicholas thompson": {
-"none": 1795279618793
+"color": "#6c6c6c",
+"ink": "#f6efe2",
+"src": "https://covers.openlibrary.org/b/id/15769027-M.jpg"
 },
 "the score takes care of itself my philosophy of leadership|bill walsh": {
 "color": "#6e6f6d",
@@ -2323,7 +2332,7 @@
 "src": "https://covers.openlibrary.org/b/id/7013626-M.jpg"
 },
 "the spymasters how the cia s directors shape history and guard the future|chris whipple": {
-"none": 1795279618793
+"none": 1797957884885
 },
 "the stranger barack obama in the white house|chuck todd": {
 "color": "#edece4",
@@ -2367,7 +2376,7 @@
 "none": 1795469008072
 },
 "the underground railroad|colson whithead": {
-"none": 1795279618793
+"none": 1797957884885
 },
 "the undoing project a friendship that changed our minds|michael lewis": {
 "color": "#68675a",
@@ -2380,7 +2389,7 @@
 "src": "https://covers.openlibrary.org/b/id/8801133-M.jpg"
 },
 "the upside of stress why stress is good for you and how to get good at it|kelly mcconigal": {
-"none": 1795279618793
+"none": 1797957884885
 },
 "the vanity fair diaries 1983 1992|tina brown": {
 "color": "#a79a91",
@@ -2393,7 +2402,7 @@
 "src": "https://covers.openlibrary.org/b/id/9339172-M.jpg"
 },
 "the wager a tale of shipwreck mutiny and murder|david grann": {
-"none": 1795279618793
+"none": 1797957884885
 },
 "the world as it is a memoir of the obama white house|ben rhodes": {
 "color": "#c2b9bc",
@@ -2656,6 +2665,9 @@
 "color": "#ffffff",
 "ink": "#1f1a14",
 "src": "https://covers.openlibrary.org/b/id/14631355-M.jpg"
+},
+"when we were young and fearless kevin russell james and the making of the modern nba|jonathan abrams": {
+"none": 1797957884885
 },
 "wherever you go there you are mindfulness meditation in everyday life|jonathan kabat zinn": {
 "none": 1795367350067
